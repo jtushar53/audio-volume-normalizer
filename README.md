@@ -21,14 +21,14 @@ cd audio-volume-normalizer
 
 2. Install required dependencies:
 ```bash
-pip install -r requirements.txt
+pip install -r python/requirements.txt
 ```
 
 ## Usage
 
 Run the main script:
 ```bash
-python audio_normalizer.py
+python python/audio_normalizer.py
 ```
 
 The script will:
